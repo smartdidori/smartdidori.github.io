@@ -382,6 +382,107 @@
       padding: 0.4rem 0.85rem;
       border-radius: 8px;
     }
+
+    /* Sister Sites Banner Section */
+    .sister-section {
+      margin-top: 3.5rem;
+      border-top: 1px solid var(--card-border);
+      padding-top: 2rem;
+    }
+
+    .sister-section-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 1.25rem;
+    }
+
+    .sister-section-title {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .sister-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.25rem;
+    }
+
+    @media (max-width: 900px) {
+      .sister-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .sister-banner-link {
+      display: block;
+      text-decoration: none;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--card-border);
+      transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+      box-shadow: 0 8px 24px -8px rgba(0, 0, 0, 0.4);
+      background: var(--card-bg);
+      line-height: 0;
+    }
+
+    .sister-banner-link img {
+      width: 100%;
+      height: auto;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+
+    .sister-banner-link:hover {
+      transform: translateY(-4px);
+      border-color: rgba(99, 102, 241, 0.5);
+      box-shadow: 0 16px 32px -10px rgba(99, 102, 241, 0.3);
+    }
+
+    .sister-banner-link:hover img {
+      transform: scale(1.02);
+    }
+
+    .sister-banner-placeholder {
+      border: 2px dashed rgba(255, 255, 255, 0.12);
+      border-radius: 16px;
+      background: rgba(18, 24, 38, 0.3);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 1.5rem 1rem;
+      min-height: 120px;
+      color: #64748b;
+      transition: border-color 0.2s;
+    }
+
+    .sister-banner-placeholder:hover {
+      border-color: rgba(255, 255, 255, 0.2);
+    }
+
+    .sister-placeholder-icon {
+      font-size: 1.4rem;
+      margin-bottom: 0.35rem;
+      opacity: 0.6;
+    }
+
+    .sister-placeholder-text {
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: #94a3b8;
+      margin-bottom: 0.2rem;
+    }
+
+    .sister-placeholder-sub {
+      font-size: 0.75rem;
+      color: #64748b;
+    }
   </style>
 </head>
 <body>
@@ -536,6 +637,36 @@
       </article>
 
     </div>
+
+    <!-- Sister Sites Section -->
+    <section class="sister-section" aria-label="자매 사이트">
+      <div class="sister-section-header">
+        <h2 class="sister-section-title">
+          <span>🔗</span> 자매 사이트
+        </h2>
+      </div>
+
+      <div class="sister-grid">
+        <!-- Sister Site 1: Kordol Docs -->
+        <a href="https://kordol-docs.vercel.app/" target="_blank" rel="noopener noreferrer" class="sister-banner-link" title="Kordol Docs (지식의 나눔터) 바로가기">
+          <img src="assets/banners/kordol-docs.svg" alt="Kordol Docs (지식의 나눔터)">
+        </a>
+
+        <!-- Sister Site 2: Placeholder -->
+        <div class="sister-banner-placeholder">
+          <div class="sister-placeholder-icon">✦</div>
+          <p class="sister-placeholder-text">자매 사이트 연결 공간</p>
+          <span class="sister-placeholder-sub">새로운 사이트가 곧 연결됩니다</span>
+        </div>
+
+        <!-- Sister Site 3: Placeholder -->
+        <div class="sister-banner-placeholder">
+          <div class="sister-placeholder-icon">✦</div>
+          <p class="sister-placeholder-text">자매 사이트 연결 공간</p>
+          <span class="sister-placeholder-sub">새로운 사이트가 곧 연결됩니다</span>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer>
